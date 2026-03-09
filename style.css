@@ -1,0 +1,115 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #121212;   
+  color: #e0e0e0;        
+  line-height: 1.6;
+}
+
+
+header {
+  background: #1f1f1f;
+  color: #4a90e2;
+  text-align: center;
+  padding: 20px;
+}
+header h1 { margin: 0; font-size: 32px; }
+header h2 { margin: 5px 0 0; font-size: 18px; }
+
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #1e1e1e;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.6);
+}
+h2 { color: #4a90e2; margin-bottom: 10px; }
+.highlight-green { color: #81c784; font-weight: bold; }
+.highlight-red { color: #e57373; font-weight: bold; }
+
+
+a { color: #4a90e2; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+
+.questions h3 { color: #4a90e2; margin-top: 20px; }
+
+
+.image { text-align: center; margin-top: 20px; }
+.image img {
+  max-width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.6);
+}
+
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #1f1f1f;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+
+.resources {
+  text-align: center;
+  margin-top: 30px;
+}
+.resources h2 {
+  color: #4a90e2;
+  margin-bottom: 20px;
+}
+.resource-card {
+  display: inline-block;
+  width: 250px;
+  margin: 15px;
+  padding: 20px;
+  background: #2a2a2a;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.6);
+  transition: transform 0.3s;
+}
+.resource-card:hover {
+  transform: translateY(-5px);
+}
+.resource-card .icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+  color: #4a90e2;
+}
+.resource-card h3 {
+  margin: 10px 0;
+  color: #e0e0e0;
+}
+.resource-card p {
+  font-size: 14px;
+  color: #bbb;
+  margin-bottom: 10px;
+}
+.resource-card a {
+  display: inline-block;
+  padding: 8px 15px;
+  background: #4a90e2;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+.resource-card a:hover {
+  background: #357ab8;
+}
+
+/* Footer easter-egg clickable text */
+.footer-easter-egg {
+  cursor: pointer;
+  color: inherit; /* match surrounding text */
+}
+
+.footer-easter-egg:hover {
+  text-decoration: none;
+}

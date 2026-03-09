@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Yassin's Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Yassin Ahmed Mahmoud</h1>
+      <h2>Suez Canal University - Faculty of Commerce</h2>
+    </header>
+
+    <main>
+      <section class="intro">
+        <p>
+          My name is Yassin. I study Commerce and I love gaming. I decided to
+          learn frontend because I always wanted to know how websites are made.
+          My favorite movie is
+          <span class="highlight-green">The Green Mile</span> and my favorite
+          series is <span class="highlight-red">La Casa de Papel</span>. In my
+          free time, I enjoy gaming, and when I have extra time I watch movies
+          or anime. My goal is to find a job in programming or to have my own
+          project where I design my website myself.
+        </p>
+      </section>
+
+      <section class="resources">
+        <h2>Helpful Resources</h2>
+        <div class="resource-card">
+          <div class="icon">🌐</div>
+          <h3>W3Schools</h3>
+          <p>Learn web development with examples and tutorials.</p>
+          <a href="https://www.w3schools.com" target="_blank"
+            >Visit W3Schools</a
+          >
+        </div>
+
+        <div class="resource-card">
+          <div class="icon">📘</div>
+          <h3>MDN Web Docs</h3>
+          <p>Comprehensive documentation for HTML, CSS, and JavaScript.</p>
+          <a href="https://developer.mozilla.org" target="_blank">Visit MDN</a>
+        </div>
+      </section>
+
+      <section class="questions">
+        <h2>Q&A Section</h2>
+        <h3>Q1: What's a DNS, and what is it used in?</h3>
+        <p>
+          DNS translates domain names into IP addresses so computers can
+          understand it.
+        </p>
+
+        <h3>
+          Q2: What's the difference between a high-level language, and a
+          low-level language?
+        </h3>
+        <p>
+          High-level languages are human-friendly (Python, JS). Low-level
+          languages are machine-oriented (Assembly, Machine code).
+        </p>
+
+        <h3>Q3: What's the difference between HTTP and HTTPS?</h3>
+        <p>
+          HTTP transfers data without security. HTTPS adds encryption (SSL/TLS)
+          for safe communication.
+        </p>
+      </section>
+
+      <section class="image">
+        <img src="dom-tree.png" alt="DOM Tree" />
+      </section>
+    </main>
+
+    <footer>
+      <p id="footer-egg" class="footer-easter-egg">© 2026 Yassin's Portfolio</p>
+    </footer>
+
+    <script>
+      document.getElementById("footer-egg").addEventListener("click", () => {
+        sessionStorage.setItem("unlocked", "true");
+        window.location.href = "info.html";
+      });
+    </script>
+  </body>
+</html>
